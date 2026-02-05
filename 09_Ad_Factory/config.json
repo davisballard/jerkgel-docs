@@ -1,0 +1,59 @@
+{
+  "brand_name": "Jerk_Gel",
+  "airtable": {
+    "images_table": "Image Ads",
+    "videos_table": "Video Scripts"
+  },
+  "field_mapping": {
+    "ad_title": "Ad Title",
+    "post_copy": "Post Copy",
+    "headline": "Headline",
+    "description": "Description",
+    "cta": "CTA",
+    "display_link": "Display Link",
+    "image_prompt": "Image Prompt",
+    "strategy": "Strategy",
+    "content_phase": "Content Phase",
+    "channel": "Channel",
+    "aspect_ratio_field": "Aspect Ratio",
+    "img_1": "IMG",
+    "img_2": "IMG 2",
+    "img_3": "IMG 3"
+  },
+  "defaults": {
+    "variations": 1,
+    "aspect_ratio": "9:16",
+    "channel": "TikTok"
+  },
+  "content_phases": [
+    "Dry January",
+    "Found Footage",
+    "Street Interviews",
+    "Event Buildup",
+    "Launch"
+  ],
+  "product_skus": [
+    "TUBE",
+    "TUB",
+    "TON"
+  ],
+  "research_paths": [
+    "07_Research/hooks-and-angles.md",
+    "07_Research/content-strategy.md",
+    "02_Visual/imagery-style.md",
+    "09_Ad_Factory/IDEATION.md"
+  ],
+  "brand_colors": {
+    "blush_rose": "#E9557C",
+    "tuscan_sun": "#F1C341",
+    "lilac_ash": "#B7A1A6",
+    "black": "#000000",
+    "white": "#FFFFFF"
+  },
+  "mascot_elements": {
+    "body": "Pink blob (Blush Rose #E9557C)",
+    "sunglasses_frame": "Yellow (Tuscan Sun #F1C341)",
+    "sunglasses_lenses": "Black",
+    "effects": "White splatter/drip"
+  }
+}
