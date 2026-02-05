@@ -13,7 +13,6 @@ Complete brand strategy, voice, visual identity, and campaign materials for Jerk
 - **06_Ad_Specs** - Meta and TikTok format specs
 - **07_Research** - 4Cs analysis, competitive landscape, content library
 - **08_Meeting_Notes** - Historical meeting notes
-- **09_Ad_Factory** - Ad ideation workspace
 - **10_Campaigns** - Campaign ideas, content strategy, launch plans
 - **2026-02-03_Brand_Foundation_Workshop** - Full workshop documentation
 

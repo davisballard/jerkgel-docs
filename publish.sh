@@ -6,7 +6,7 @@ SOURCE="/Users/davisballard/Documents/claude-creative-work/Agency_Simulation_Roo
 DEST="/Users/davisballard/Documents/jerkgel-docs/"
 
 echo "📦 Syncing Jerk Gel files..."
-rsync -av --delete --exclude='.git' --exclude='.cursor' --exclude='publish.sh' --exclude='README.md' "$SOURCE" "$DEST"
+rsync -av --delete --exclude='.git' --exclude='.cursor' --exclude='publish.sh' --exclude='README.md' --exclude='09_Ad_Factory' "$SOURCE" "$DEST"
 
 echo "📝 Committing changes..."
 cd "$DEST"
